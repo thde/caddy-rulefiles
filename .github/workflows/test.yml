@@ -38,7 +38,7 @@ jobs:
       - uses: dominikh/staticcheck-action@v1.4.1
         with:
           install-go: false
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: latest
       - uses: golang/govulncheck-action@v1
